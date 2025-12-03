@@ -1,0 +1,166 @@
+body {
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0;
+    background-color: rgb(40, 22, 12);
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    height: 100vh;
+}
+
+.logo-navigation-container {
+    background-color: rgb(50, 31, 23);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.logo-description-container {
+    margin-top: 10px;
+    background-image: url(/6-lesson/HW-HW/img/IMG_4218.jpg);
+    height: 150vh;
+    background-size: cover;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+
+.header-title{
+    text-align: center;
+    margin-left: 10%;
+    font-size: 34px;
+    color: rgb(255, 255, 255);
+    
+}
+
+.erm {
+    color: rgb(138, 101, 82);
+    
+}
+
+a > svg {
+    width: 50px;
+    height: 30px;
+}
+
+.navigation {
+    margin-bottom: 20px;
+    margin-right: 10%;
+    text-align: center;
+}
+
+.navigation > a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: white;   
+}
+
+#login {
+    background-color: rgb(81, 55, 15);
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.title {
+    text-align: center;
+    font-size: 190px;
+    text-shadow: 1px 1px 5px white;
+    margin-top: -10px;
+}
+
+.title-section {
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(138, 101, 82);
+}
+
+.section {
+    background-color: rgba(255, 255, 255, 0.614);
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 210px;
+    
+}
+
+section {
+    margin-left: 20%;
+    margin-right: 20%;
+    background-color: rgb(40, 22, 12);
+    margin-bottom: 100px;
+}
+
+.photo > a > img {
+    width: 200px;
+}
+
+.photo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lorem {
+    padding-top: 50px;
+    display: flex;
+    
+}
+
+.lorem > img {
+    width: 150px;
+}
+
+.text {
+    margin-left: 20px;
+    color: rgb(88, 80, 80);
+}
+
+.footer {
+    background-color: rgba(240, 248, 255, 0.207);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    
+}
+
+.contact > a {
+    margin-right: 20px;
+}
+
+.contact > a > img {
+    width: 40px;
+}
+
+.lorem > .text {
+    font-size: 3 0px;
+    color: white;
+}
+
+.ps {
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.title-price {
+    font-size: 40px;
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+}
+
+
+
